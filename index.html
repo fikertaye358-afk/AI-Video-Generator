@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎬 AI Video Generator</h1>
+
+    <textarea
+        id="prompt"
+        placeholder="Write your video script here..."
+        rows="10"></textarea>
+
+    <button id="generateBtn">
+        Generate Video
+    </button>
+
+    <div id="loading" style="display:none;">
+        Generating video...
+    </div>
+
+    <video
+        id="videoPlayer"
+        controls
+        style="display:none;width:100%;margin-top:20px;">
+    </video>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
